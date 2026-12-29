@@ -1,0 +1,31 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "datavideo-visca",
+	"name": "datavideo-visca",
+	"shortname": "dv-visca",
+	"description": "Controls Datavideo PTZ cameras with the DVIP protocol",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-datavideo-visca.git",
+	"bugs": "https://github.com/bitfocus/companion-module-datavideo-visca/issues",
+	"maintainers": [
+		{
+			"name": "Rose O"
+		},
+		{
+			"name": "Håkon Nessjøen",
+			"email": "haakon@bitfocus.io"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Datavideo",
+	"products": ["VISCA"],
+	"keywords": ["Protocol", "Camera"]
+}
